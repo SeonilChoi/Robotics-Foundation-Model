@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1440" width="1000" height="1440" font-family="Arial, Helvetica, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif">
+<rect width="1000" height="1440" fill="#ffffff"/>
+<text x="500" y="62" text-anchor="middle" font-size="40" font-weight="700" fill="#000">WAM Engineer</text>
+<text x="500" y="94" text-anchor="middle" font-size="16" fill="#555">Paper review roadmap to World Action Models</text>
+<line x1="500" y1="112" x2="500" y2="1320" stroke="#2B78E4" stroke-width="4" stroke-dasharray="2 10" stroke-linecap="round"/>
+<line x1="360.0" y1="190" x2="320" y2="190.0" stroke="#2B78E4" stroke-width="2.5" stroke-dasharray="6 6"/>
+<line x1="640.0" y1="190" x2="680" y2="190.0" stroke="#2B78E4" stroke-width="2.5" stroke-dasharray="6 6"/>
+<line x1="360.0" y1="360" x2="320" y2="333.0" stroke="#2B78E4" stroke-width="2.5" stroke-dasharray="6 6"/>
+<line x1="360.0" y1="360" x2="320" y2="387.0" stroke="#2B78E4" stroke-width="2.5" stroke-dasharray="6 6"/>
+<line x1="640.0" y1="360" x2="680" y2="360.0" stroke="#2B78E4" stroke-width="2.5" stroke-dasharray="6 6"/>
+<line x1="360.0" y1="560" x2="320" y2="533.0" stroke="#2B78E4" stroke-width="2.5" stroke-dasharray="6 6"/>
+<line x1="360.0" y1="560" x2="320" y2="587.0" stroke="#2B78E4" stroke-width="2.5" stroke-dasharray="6 6"/>
+<line x1="640.0" y1="560" x2="680" y2="560.0" stroke="#2B78E4" stroke-width="2.5" stroke-dasharray="6 6"/>
+<line x1="640.0" y1="730" x2="680" y2="730.0" stroke="#2B78E4" stroke-width="2.5" stroke-dasharray="6 6"/>
+<line x1="360.0" y1="900" x2="320" y2="873.0" stroke="#2B78E4" stroke-width="2.5" stroke-dasharray="6 6"/>
+<line x1="360.0" y1="900" x2="320" y2="927.0" stroke="#2B78E4" stroke-width="2.5" stroke-dasharray="6 6"/>
+<line x1="640.0" y1="900" x2="680" y2="900.0" stroke="#2B78E4" stroke-width="2.5" stroke-dasharray="6 6"/>
+<line x1="360.0" y1="1110" x2="320" y2="1083.0" stroke="#2B78E4" stroke-width="2.5" stroke-dasharray="6 6"/>
+<line x1="360.0" y1="1110" x2="320" y2="1137.0" stroke="#2B78E4" stroke-width="2.5" stroke-dasharray="6 6"/>
+<line x1="640.0" y1="1110" x2="680" y2="1056.0" stroke="#2B78E4" stroke-width="2.5" stroke-dasharray="6 6"/>
+<line x1="640.0" y1="1110" x2="680" y2="1110.0" stroke="#2B78E4" stroke-width="2.5" stroke-dasharray="6 6"/>
+<line x1="640.0" y1="1110" x2="680" y2="1164.0" stroke="#2B78E4" stroke-width="2.5" stroke-dasharray="6 6"/>
+<rect x="50" y="169.0" width="270" height="42" rx="5" fill="#FFE599" stroke="#000" stroke-width="2"/>
+<circle cx="72" cy="190.0" r="12" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="72" y="194.5" text-anchor="middle" font-size="12" font-weight="700" fill="#000">1</text>
+<text x="92" y="195.0" font-size="15" font-weight="400" fill="#000">Attention Is All You Need</text>
+<text x="310" y="195.0" text-anchor="end" font-size="12" fill="#555">2017</text>
+<rect x="680" y="169.0" width="270" height="42" rx="5" fill="#FFE599" stroke="#000" stroke-width="2"/>
+<circle cx="702" cy="190.0" r="12" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="702" y="194.5" text-anchor="middle" font-size="12" font-weight="700" fill="#000">2</text>
+<text x="722" y="195.0" font-size="15" font-weight="400" fill="#000">ViT</text>
+<text x="940" y="195.0" text-anchor="end" font-size="12" fill="#555">2020</text>
+<rect x="360.0" y="162.0" width="280" height="56" rx="6" fill="#FDFF00" stroke="#000" stroke-width="2.5"/>
+<text x="500" y="197" text-anchor="middle" font-size="20" font-weight="700" fill="#000">Transformer</text>
+<rect x="50" y="312.0" width="270" height="42" rx="5" fill="#FFE599" stroke="#000" stroke-width="2"/>
+<circle cx="72" cy="333.0" r="12" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="72" y="337.5" text-anchor="middle" font-size="12" font-weight="700" fill="#000">3</text>
+<text x="92" y="338.0" font-size="15" font-weight="400" fill="#000">DDPM</text>
+<text x="310" y="338.0" text-anchor="end" font-size="12" fill="#555">2020</text>
+<rect x="50" y="366.0" width="270" height="42" rx="5" fill="#FFE599" stroke="#000" stroke-width="2"/>
+<circle cx="72" cy="387.0" r="12" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="72" y="391.5" text-anchor="middle" font-size="12" font-weight="700" fill="#000">4</text>
+<text x="92" y="392.0" font-size="15" font-weight="400" fill="#000">Flow Matching</text>
+<text x="310" y="392.0" text-anchor="end" font-size="12" fill="#555">2022</text>
+<rect x="680" y="339.0" width="270" height="42" rx="5" fill="#FFE599" stroke="#000" stroke-width="2"/>
+<circle cx="702" cy="360.0" r="12" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="702" y="364.5" text-anchor="middle" font-size="12" font-weight="700" fill="#000">5</text>
+<text x="722" y="365.0" font-size="15" font-weight="400" fill="#000">DiT</text>
+<text x="940" y="365.0" text-anchor="end" font-size="12" fill="#555">2022</text>
+<rect x="360.0" y="332.0" width="280" height="56" rx="6" fill="#FDFF00" stroke="#000" stroke-width="2.5"/>
+<text x="500" y="367" text-anchor="middle" font-size="20" font-weight="700" fill="#000">Diffusion &amp; Flow</text>
+<rect x="50" y="512.0" width="270" height="42" rx="5" fill="#FFE599" stroke="#000" stroke-width="2"/>
+<circle cx="72" cy="533.0" r="12" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="72" y="537.5" text-anchor="middle" font-size="12" font-weight="700" fill="#000">6</text>
+<text x="92" y="538.0" font-size="15" font-weight="400" fill="#000">Video Diffusion Models</text>
+<text x="310" y="538.0" text-anchor="end" font-size="12" fill="#555">2022</text>
+<rect x="50" y="566.0" width="270" height="42" rx="5" fill="#FFE599" stroke="#000" stroke-width="2"/>
+<circle cx="72" cy="587.0" r="12" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="72" y="591.5" text-anchor="middle" font-size="12" font-weight="700" fill="#000">7</text>
+<text x="92" y="592.0" font-size="15" font-weight="400" fill="#000">Genie</text>
+<text x="310" y="592.0" text-anchor="end" font-size="12" fill="#555">2024</text>
+<rect x="680" y="539.0" width="270" height="42" rx="5" fill="#FFE599" stroke="#000" stroke-width="2"/>
+<circle cx="702" cy="560.0" r="12" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="702" y="564.5" text-anchor="middle" font-size="12" font-weight="700" fill="#000">8</text>
+<text x="722" y="565.0" font-size="15" font-weight="400" fill="#000">Cosmos World Foundation</text>
+<text x="940" y="565.0" text-anchor="end" font-size="12" fill="#555">2025</text>
+<rect x="360.0" y="532.0" width="280" height="56" rx="6" fill="#FDFF00" stroke="#000" stroke-width="2.5"/>
+<text x="500" y="567" text-anchor="middle" font-size="20" font-weight="700" fill="#000">Video World Model</text>
+<rect x="680" y="709.0" width="270" height="42" rx="5" fill="#FFE599" stroke="#000" stroke-width="2"/>
+<circle cx="702" cy="730.0" r="12" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="702" y="734.5" text-anchor="middle" font-size="12" font-weight="700" fill="#000">9</text>
+<text x="722" y="735.0" font-size="15" font-weight="400" fill="#000">Diffusion Policy</text>
+<text x="940" y="735.0" text-anchor="end" font-size="12" fill="#555">2023</text>
+<rect x="360.0" y="702.0" width="280" height="56" rx="6" fill="#FDFF00" stroke="#000" stroke-width="2.5"/>
+<text x="500" y="737" text-anchor="middle" font-size="20" font-weight="700" fill="#000">Robot Policy</text>
+<rect x="50" y="852.0" width="270" height="42" rx="5" fill="#FFE599" stroke="#000" stroke-width="2"/>
+<circle cx="72" cy="873.0" r="12" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="72" y="877.5" text-anchor="middle" font-size="12" font-weight="700" fill="#000">10</text>
+<text x="92" y="878.0" font-size="15" font-weight="400" fill="#000">RT-2</text>
+<text x="310" y="878.0" text-anchor="end" font-size="12" fill="#555">2023</text>
+<rect x="50" y="906.0" width="270" height="42" rx="5" fill="#FFE599" stroke="#000" stroke-width="2"/>
+<circle cx="72" cy="927.0" r="12" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="72" y="931.5" text-anchor="middle" font-size="12" font-weight="700" fill="#000">11</text>
+<text x="92" y="932.0" font-size="15" font-weight="400" fill="#000">π0</text>
+<text x="310" y="932.0" text-anchor="end" font-size="12" fill="#555">2024</text>
+<rect x="680" y="879.0" width="270" height="42" rx="5" fill="#FFE599" stroke="#000" stroke-width="2"/>
+<circle cx="702" cy="900.0" r="12" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="702" y="904.5" text-anchor="middle" font-size="12" font-weight="700" fill="#000">12</text>
+<text x="722" y="905.0" font-size="15" font-weight="400" fill="#000">Latent Action Pretraining</text>
+<text x="940" y="905.0" text-anchor="end" font-size="12" fill="#555">2024</text>
+<rect x="360.0" y="872.0" width="280" height="56" rx="6" fill="#FDFF00" stroke="#000" stroke-width="2.5"/>
+<text x="500" y="907" text-anchor="middle" font-size="20" font-weight="700" fill="#000">Vision-Language-Action</text>
+<rect x="50" y="1062.0" width="270" height="42" rx="5" fill="#FFE599" stroke="#000" stroke-width="2"/>
+<circle cx="72" cy="1083.0" r="12" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="72" y="1087.5" text-anchor="middle" font-size="12" font-weight="700" fill="#000">13</text>
+<text x="92" y="1088.0" font-size="15" font-weight="400" fill="#000">UniPi</text>
+<text x="310" y="1088.0" text-anchor="end" font-size="12" fill="#555">2023</text>
+<rect x="50" y="1116.0" width="270" height="42" rx="5" fill="#FFE599" stroke="#000" stroke-width="2"/>
+<circle cx="72" cy="1137.0" r="12" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="72" y="1141.5" text-anchor="middle" font-size="12" font-weight="700" fill="#000">14</text>
+<text x="92" y="1142.0" font-size="15" font-weight="400" fill="#000">Unified Video Action</text>
+<text x="310" y="1142.0" text-anchor="end" font-size="12" fill="#555">2025</text>
+<rect x="680" y="1035.0" width="270" height="42" rx="5" fill="#FFE599" stroke="#000" stroke-width="2"/>
+<circle cx="702" cy="1056.0" r="12" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="702" y="1060.5" text-anchor="middle" font-size="12" font-weight="700" fill="#000">15</text>
+<text x="722" y="1061.0" font-size="15" font-weight="400" fill="#000">Cosmos Policy</text>
+<text x="940" y="1061.0" text-anchor="end" font-size="12" fill="#555">2026</text>
+<rect x="680" y="1089.0" width="270" height="42" rx="5" fill="#FFB000" stroke="#000" stroke-width="2"/>
+<circle cx="702" cy="1110.0" r="12" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="702" y="1114.5" text-anchor="middle" font-size="12" font-weight="700" fill="#000">16</text>
+<text x="722" y="1115.0" font-size="15" font-weight="700" fill="#000">DreamZero ★</text>
+<text x="940" y="1115.0" text-anchor="end" font-size="12" fill="#555">2026</text>
+<rect x="680" y="1143.0" width="270" height="42" rx="5" fill="#FFE599" stroke="#000" stroke-width="2"/>
+<circle cx="702" cy="1164.0" r="12" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="702" y="1168.5" text-anchor="middle" font-size="12" font-weight="700" fill="#000">17</text>
+<text x="722" y="1169.0" font-size="15" font-weight="400" fill="#000">Fast-WAM</text>
+<text x="940" y="1169.0" text-anchor="end" font-size="12" fill="#555">2026</text>
+<rect x="360.0" y="1082.0" width="280" height="56" rx="6" fill="#FDFF00" stroke="#000" stroke-width="2.5"/>
+<text x="500" y="1117" text-anchor="middle" font-size="20" font-weight="700" fill="#000">World Action Model</text>
+<rect x="350" y="1290" width="300" height="60" rx="30" fill="#000"/>
+<text x="500" y="1327" text-anchor="middle" font-size="20" font-weight="700" fill="#fff">Build your own WAM</text>
+<rect x="200" y="1380" width="28" height="20" rx="3" fill="#FDFF00" stroke="#000" stroke-width="1.5"/>
+<text x="236" y="1395" font-size="14" fill="#333">Stage</text>
+<rect x="330" y="1380" width="28" height="20" rx="3" fill="#FFE599" stroke="#000" stroke-width="1.5"/>
+<text x="366" y="1395" font-size="14" fill="#333">Must-read paper</text>
+<rect x="520" y="1380" width="28" height="20" rx="3" fill="#FFB000" stroke="#000" stroke-width="1.5"/>
+<text x="556" y="1395" font-size="14" fill="#333">Key WAM paper</text>
+<circle cx="700" cy="1390" r="10" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="700" y="1394" text-anchor="middle" font-size="11" font-weight="700">1</text>
+<text x="718" y="1395" font-size="14" fill="#333">Reading order</text>
+</svg>

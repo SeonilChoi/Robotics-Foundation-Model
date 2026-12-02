@@ -93,3 +93,17 @@
 ### LatentVLA: Efficient Vision-Language Models for Autonomous Driving via Latent Action Prediction [:page_facing_up:](https://arxiv.org/pdf/2601.05611v1)
 ### SmolVLA: A Vision-Language-Action Model for Affordable and Efficient Robotics [:page_facing_up:](https://arxiv.org/pdf/2506.01844)
 ### CogACT: A Foundational Vision-Language-Action Model for Synergizing Cognition and Action in Robotic Manipulation [:page_facing_up:](https://arxiv.org/pdf/2411.19650)
+
+## Part 7. World Action Models (WAM)
+
+### Learning Universal Policies via Text-Guided Video Generation (UniPi) [:page_facing_up:](https://arxiv.org/pdf/2302.00111)
+### Unleashing Large-Scale Video Generative Pre-training for Visual Robot Manipulation (GR-1) [:page_facing_up:](https://arxiv.org/pdf/2312.13139)
+### Video Prediction Policy: A Generalist Robot Policy with Predictive Visual Representations [:page_facing_up:](https://arxiv.org/pdf/2412.14803)
+### Unified Video Action Model [:page_facing_up:](https://arxiv.org/pdf/2503.00200)
+### Genie Envisioner: A Unified World Foundation Platform for Robotic Manipulation [:page_facing_up:](https://arxiv.org/pdf/2508.05635)
+### Motus: A Unified Latent Action World Model [:page_facing_up:](https://arxiv.org/pdf/2512.13030)
+### Cosmos Policy: Fine-Tuning Video Models for Visuomotor Control and Planning [:page_facing_up:](https://arxiv.org/pdf/2601.16163)
+### World Action Models are Zero-shot Policies (DreamZero) [:page_facing_up:](https://arxiv.org/pdf/2602.15922)
+### Fast-WAM: Do World Action Models Need Test-time Future Imagination? [:page_facing_up:](https://arxiv.org/pdf/2603.16666)
+### GigaWorld-Policy: An Efficient Action-Centered World-Action Model [:page_facing_up:](https://arxiv.org/pdf/2603.17240)
+### World-Action Models for Robot Learning and Control: A Survey [:page_facing_up:](https://arxiv.org/pdf/2609.16074)

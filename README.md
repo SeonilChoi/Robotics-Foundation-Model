@@ -70,7 +70,14 @@
 ### Scalable Diffusion Models with Transformers [:page_facing_up:](https://arxiv.org/pdf/2212.09748)
 ### Flow Matching for Generative Modeling [:page_facing_up:](https://arxiv.org/pdf/2210.02747)
 
-## Part 4. Diffusion-Based Robot Learning
+## Part 4. Video Generation & World Foundation Models
+
+### Video Diffusion Models [:page_facing_up:](https://arxiv.org/pdf/2204.03458)
+### Genie: Generative Interactive Environments [:page_facing_up:](https://arxiv.org/pdf/2402.15391)
+### Cosmos World Foundation Model Platform for Physical AI [:page_facing_up:](https://arxiv.org/pdf/2501.03575)
+### Wan: Open and Advanced Large-Scale Video Generative Models [:page_facing_up:](https://arxiv.org/pdf/2503.20314)
+
+## Part 5. Diffusion-Based Robot Learning
 
 ### Diffusion Policy: Visuomotor Policy Learning via Action Diffusion [:page_facing_up:](https://arxiv.org/pdf/2303.04137)
 ### Diffusion Models for Robotic Manipulation: A Survey [:page_facing_up:](https://arxiv.org/pdf/2504.08438)
@@ -78,7 +85,7 @@
 ### RDT-1B: a Diffusion Foundation Model for Bimanual Manipulation [:page_facing_up:](https://arxiv.org/pdf/2410.07864)
 ### Octo: An Open-Source Generalist Robot Policy [:page_facing_up:](https://arxiv.org/pdf/2405.12213)
 
-## Part 5. Vision-Language-Action Foundation Models
+## Part 6. Vision-Language-Action Foundation Models
 
 ### RT-1: Robotics Transformer for Real-World Control at Scale [:page_facing_up:](https://arxiv.org/pdf/2212.06817)
 ### RT-2: Vision-Language-Action Models Transfer Web Knowledge to Robotic Control [:page_facing_up:](https://arxiv.org/pdf/2307.15818)
@@ -87,14 +94,14 @@
 ### π0: A Vision-Language-Action Flow Model for General Robot Control [:page_facing_up:](https://arxiv.org/pdf/2410.24164)
 ### GR00T N1: An Open Foundation Model for Generalist Humanoid Robots [:page_facing_up:](https://arxiv.org/pdf/2503.14734)
 
-## Part 6. Advanced Vision-Language-Action Architectures
+## Part 7. Advanced Vision-Language-Action Architectures
 
 ### Latent Action Pretraining from Videos [:page_facing_up:](https://arxiv.org/pdf/2410.11758)
 ### LatentVLA: Efficient Vision-Language Models for Autonomous Driving via Latent Action Prediction [:page_facing_up:](https://arxiv.org/pdf/2601.05611v1)
 ### SmolVLA: A Vision-Language-Action Model for Affordable and Efficient Robotics [:page_facing_up:](https://arxiv.org/pdf/2506.01844)
 ### CogACT: A Foundational Vision-Language-Action Model for Synergizing Cognition and Action in Robotic Manipulation [:page_facing_up:](https://arxiv.org/pdf/2411.19650)
 
-## Part 7. World Action Models (WAM)
+## Part 8. World Action Models (WAM)
 
 ### Learning Universal Policies via Text-Guided Video Generation (UniPi) [:page_facing_up:](https://arxiv.org/pdf/2302.00111)
 ### Unleashing Large-Scale Video Generative Pre-training for Visual Robot Manipulation (GR-1) [:page_facing_up:](https://arxiv.org/pdf/2312.13139)
